@@ -8,7 +8,7 @@ repository = "https://github.com/vito/dang"
 
 [grammars.dang]
 repository = "https://github.com/vito/dang"
-commit = "a075f90c9e10cb13bd5da480659a47a862fe0f56"
+commit = "f2e68b791420855152b5af55a19498e53b6b58ff"
 path = "treesitter"
 
 [language_servers.dang-lsp]
