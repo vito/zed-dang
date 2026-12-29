@@ -2,6 +2,10 @@
 (object_decl
   (symbol) @name) @item
 
+;; Type extensions, by the whole name of the type they add to
+(extend_decl
+  (extended_name) @name) @item
+
 ;; Directive declarations
 (directive_decl
   (directive_name) @name) @item
